@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Property - RealEstate</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🏠 RealEstate</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="sell.html">Sell</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="login.html" class="login-btn">
+        Login
+    </a>
+
+</header>
+
+<main class="sell-page">
+
+    <h1>Sell Your Property</h1>
+
+    <p>Fill in the details below to list your property.</p>
+
+    <form class="sell-form" id="sellForm">
+
+        <input
+            type="text"
+            id="propertyTitle"
+            placeholder="Property Title"
+            required
+        >
+
+        <input
+            type="text"
+            id="ownerName"
+            placeholder="Owner Name"
+            required
+        >
+
+        <input
+            type="text"
+            id="city"
+            placeholder="City"
+            required
+        >
+
+        <select id="propertyType" required>
+            <option value="">Select Property Type</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+            <option>Independent House</option>
+            <option>Plot</option>
+        </select>
+
+        <input
+            type="number"
+            id="price"
+            placeholder="Expected Price"
+            required
+        >
+
+        <select id="bhk" required>
+            <option value="">Select BHK</option>
+            <option>1 BHK</option>
+            <option>2 BHK</option>
+            <option>3 BHK</option>
+            <option>4 BHK</option>
+            <option>5+ BHK</option>
+        </select>
+
+        <input
+            type="tel"
+            id="contactNumber"
+            placeholder="Contact Number"
+            required
+        >
+
+        <input
+            type="file"
+            id="propertyImage"
+            accept="image/*"
+        >
+
+        <textarea
+            id="description"
+            rows="5"
+            placeholder="Property Description"
+            required></textarea>
+
+        <button
+            type="submit"
+            class="post-btn">
+            Post Property
+        </button>
+
+        <p id="sellMessage"></p>
+
+    </form>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

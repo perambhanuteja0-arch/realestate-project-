@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Properties</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🏠 RealEstate</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="sell.html">Sell</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="login.html" class="login-btn">Login</a>
+</header>
+
+<section class="buy-page">
+
+    <h1>Buy Properties</h1>
+    <p>FIND YOUR DREAM APARTMENT, PLOT, OR 2BHK.</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search by city">
+        <button type="button" id="searchBtn">Search</button>
+    </div>
+
+    <div class="filters">
+
+        <select id="cityFilter">
+            <option>Select City</option>
+            <option>Hyderabad</option>
+            <option>Bangalore</option>
+            <option>Chennai</option>
+        </select>
+
+        <select id="propertyTypeFilter">
+            <option>Property Type</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+            <option>Independent House</option>
+            <option>Plot</option>
+        </select>
+
+        <select id="budgetFilter">
+            <option>Budget</option>
+            <option>₹50 Lakhs</option>
+            <option>₹1 Crore</option>
+            <option>₹2 Crore+</option>
+        </select>
+
+        <button class="filter-btn" id="filterBtn">
+            Apply Filters
+        </button>
+
+    </div>
+
+    <h2 class="property-title">Available Properties</h2>
+
+    <div class="cards">
+
+        <div class="card" data-city="hyderabad" data-type="apartment">
+            <img src="images/aprt.jpg" alt="Luxury Apartment">
+            <h3>Luxury Apartment</h3>
+            <h4>₹85 Lakhs</h4>
+            <p>⭐⭐⭐⭐☆ (4.5)</p>
+
+            <div class="card-buttons">
+                <button class="favorite-btn">🤍 Favorite</button>
+
+                <a href="property.html">
+                    <button>View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card" data-city="bangalore" data-type="apartment">
+            <img src="images/2bhk.jpg.jpg" alt="2 BHK Flat">
+            <h3>2 BHK Flat</h3>
+            <h4>₹62 Lakhs</h4>
+            <p>⭐⭐⭐⭐⭐ (5.0)</p>
+
+            <div class="card-buttons">
+                <button class="favorite-btn">🤍 Favorite</button>
+
+                <a href="property.html">
+                    <button>View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card" data-city="chennai" data-type="villa">
+            <img src="images/villa.jpg" alt="Premium Villa">
+            <h3>Premium Villa</h3>
+            <h4>₹1.2 Crore</h4>
+            <p>⭐⭐⭐⭐☆ (4.8)</p>
+
+            <div class="card-buttons">
+                <button class="favorite-btn">🤍 Favorite</button>
+
+                <a href="property.html">
+                    <button>View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card" data-city="hyderabad" data-type="apartment">
+            <img src="images/aprtjpg.jpg" alt="Modern Penthouse">
+            <h3>Modern Penthouse</h3>
+            <h4>₹2.8 Crore</h4>
+            <p>⭐⭐⭐⭐⭐ (5.0)</p>
+
+            <div class="card-buttons">
+                <button class="favorite-btn">🤍 Favorite</button>
+
+                <a href="property.html">
+                    <button>View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card" data-city="bangalore" data-type="independent house">
+            <img src="images/2bhk.jpg.jpg" alt="Independent House">
+            <h3>Independent House</h3>
+            <h4>₹95 Lakhs</h4>
+            <p>⭐⭐⭐⭐☆ (4.6)</p>
+
+            <div class="card-buttons">
+                <button class="favorite-btn">🤍 Favorite</button>
+
+                <a href="property.html">
+                    <button>View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="card" data-city="chennai" data-type="plot">
+            <img src="images/plot.jpg.webp" alt="Residential Plot">
+            <h3>Residential Plot</h3>
+            <h4>₹45 Lakhs</h4>
+            <p>⭐⭐⭐⭐☆ (4.4)</p>
+
+            <div class="card-buttons">
+                <button class="favorite-btn">🤍 Favorite</button>
+
+                <a href="property.html">
+                    <button>View Details</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

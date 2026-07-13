@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - RealEstate</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🏠 RealEstate</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="sell.html">Sell</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="login.html" class="login-btn">Login</a>
+</header>
+
+<main class="contact-page">
+
+    <div class="contact-box">
+
+        <h1>Contact Us</h1>
+        <p>We're here to help you find your dream property.</p>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="contactName"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="contactEmail"
+                placeholder="Your Email"
+                required
+            >
+
+            <input
+                type="tel"
+                id="contactPhone"
+                placeholder="Phone Number"
+                required
+            >
+
+            <textarea
+                id="contactMessage"
+                rows="5"
+                placeholder="Your Message"
+                required></textarea>
+
+            <button
+                type="submit"
+                class="contact-btn">
+                Send Message
+            </button>
+
+            <p id="contactStatus"></p>
+
+        </form>
+
+        <div class="contact-info">
+            <p>📍 Chennai, Tamil Nadu</p>
+            <p>📞 +91 98765 43210</p>
+            <p>📧 support@realestate.com</p>
+        </div>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
